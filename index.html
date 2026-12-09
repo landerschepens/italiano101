@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Italiano 101 practice</title>
+    <meta name="claude:search" content="A Dutch to Italian practice app with typed answers and multiple choice. It drills verb conjugations, words and everyday sentences, and keeps track of the ones you find difficult.">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+    <style>
+        :root{color-scheme:light;--bg:#eef2f8;--card:#fff;--ink:#17213c;--dim:#59627a;--blue:#2347c5;--on:#fff;--lemon:#ffd93d;--ok:#13733f;--no:#b8321f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+        @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#10162a;--card:#1a2340;--ink:#eef1fa;--dim:#a5aec8;--blue:#8ea8ff;--on:#10162a;--ok:#62d394;--no:#ff8d7a}}
+        :root[data-theme="dark"]{color-scheme:dark;--bg:#10162a;--card:#1a2340;--ink:#eef1fa;--dim:#a5aec8;--blue:#8ea8ff;--on:#10162a;--ok:#62d394;--no:#ff8d7a}
+        *{box-sizing:border-box}
+        body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Bricolage Grotesque",system-ui,sans-serif}
+        main{max-width:640px;margin:auto;padding:20px 16px}
+        h1{margin:0 0 12px;font-size:1.6rem}
+        button,input,textarea{font:inherit;color:inherit}
+        button{cursor:pointer;border:2px solid var(--blue);background:transparent;border-radius:8px;padding:6px 14px}
+        button.on,button.go{background:var(--blue);color:var(--on)}
+        :focus-visible{outline:3px solid var(--lemon);outline-offset:2px}
+        .row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+        .card{background:var(--card);border-radius:16px;padding:22px;margin-top:16px;border-top:8px solid var(--blue)}
+        .prompt{font-size:clamp(1.6rem,6vw,2.3rem);font-weight:700;line-height:1.2;margin:6px 0 18px}
+        .dim{color:var(--dim);font-size:.9rem}
+        input,textarea{width:100%;background:var(--bg);border:2px solid var(--dim);border-radius:8px;padding:12px;font-size:1.15rem}
+        .opt{display:block;width:100%;text-align:left;margin:8px 0}
+        .opt.right{border-color:var(--ok);color:var(--ok);font-weight:700}
+        .opt.wrong{border-color:var(--no);color:var(--no);text-decoration:line-through}
+        .ok{color:var(--ok)}.no{color:var(--no)}
+        li{margin-bottom:6px}
+    </style>
+</head>
+<body>
+<main>
+    <h1>Italiano 101</h1>
+    <div class="row" id="modes"></div>
+    <div class="row" id="cats"></div>
+    <div id="app" aria-live="polite"></div>
+</main>
+<script src="index.js"></script>
+</body>
+</html>
