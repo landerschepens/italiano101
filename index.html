@@ -1,38 +1,38 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Italiano">
-    <meta name="theme-color" content="#2347c5">
-    <link rel="manifest" href="manifest.json">
-    <link rel="apple-touch-icon" href="icon.png">
-    <title>Italiano 101</title>
-    <style>
-        :root{color-scheme:light dark;--bg:#eef2f8;--card:#fff;--ink:#17213c;--dim:#59627a;--blue:#2347c5;--on:#fff;--ok:#13733f;--no:#b8321f}
-        @media(prefers-color-scheme:dark){:root{--bg:#10162a;--card:#1a2340;--ink:#eef1fa;--dim:#a5aec8;--blue:#8ea8ff;--on:#10162a;--ok:#62d394;--no:#ff8d7a}}
-        *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-        body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.4 -apple-system,system-ui,sans-serif;-webkit-text-size-adjust:100%}
-        body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top);background:var(--bg);z-index:1}
-        main{max-width:600px;margin:auto;padding:calc(env(safe-area-inset-top) + 12px) calc(env(safe-area-inset-right) + 16px) calc(env(safe-area-inset-bottom) + 24px) calc(env(safe-area-inset-left) + 16px)}
-        h1{margin:4px 0 12px}h2{font-size:1.1rem;margin:22px 0 8px}
-        button,input,textarea{font:inherit;color:inherit}
-        button{min-height:48px;border:2px solid var(--blue);background:transparent;border-radius:12px;padding:8px 14px;touch-action:manipulation}
-        button.go{background:var(--blue);color:var(--on);font-weight:600}
-        .row{display:flex;gap:8px;margin:10px 0}.bar{justify-content:space-between;margin-top:0}.grow{flex:1}
-        .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-        .tile{display:block;width:100%;text-align:left;background:var(--card);border-color:transparent;border-left:6px solid var(--blue)}
-        small{display:block;color:var(--dim)}
-        .wide,.opt{display:block;width:100%;margin-top:10px}
-        .opt{text-align:left;background:var(--card)}
-        .opt.right{border-color:var(--ok);color:var(--ok);font-weight:700}
-        .opt.wrong{border-color:var(--no);color:var(--no);text-decoration:line-through}
-        .prompt{font-size:1.6rem;font-weight:700;line-height:1.2;margin:8px 0 14px}
-        .dim{color:var(--dim);font-size:.9rem}.ok{color:var(--ok)}.no{color:var(--no)}
-        input,textarea{width:100%;background:var(--card);border:2px solid var(--dim);border-radius:12px;padding:12px;font-size:20px}
-        .acc{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:8px}.acc button{min-height:44px;padding:0}
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Italiano">
+<meta name="theme-color" content="#2347c5">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.png">
+<title>Italiano 101</title>
+<style>
+:root{color-scheme:light dark;--bg:#eef2f8;--card:#fff;--ink:#17213c;--dim:#59627a;--blue:#2347c5;--on:#fff;--ok:#13733f;--no:#b8321f}
+@media(prefers-color-scheme:dark){:root{--bg:#10162a;--card:#1a2340;--ink:#eef1fa;--dim:#a5aec8;--blue:#8ea8ff;--on:#10162a;--ok:#62d394;--no:#ff8d7a}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.4 -apple-system,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top);background:var(--bg);z-index:1}
+main{max-width:600px;margin:auto;padding:calc(env(safe-area-inset-top) + 12px) calc(env(safe-area-inset-right) + 16px) calc(env(safe-area-inset-bottom) + 24px) calc(env(safe-area-inset-left) + 16px)}
+h1{margin:4px 0 12px}h2{font-size:1.1rem;margin:22px 0 8px}
+button,input,textarea{font:inherit;color:inherit}
+button{min-height:48px;border:2px solid var(--blue);background:transparent;border-radius:12px;padding:8px 14px;touch-action:manipulation}
+button.go{background:var(--blue);color:var(--on);font-weight:600}
+.row{display:flex;gap:8px;margin:10px 0}.bar{justify-content:space-between;margin-top:0}.grow{flex:1}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tile{display:block;width:100%;text-align:left;background:var(--card);border-color:transparent;border-left:6px solid var(--blue)}
+small{display:block;color:var(--dim)}
+.wide,.opt{display:block;width:100%;margin-top:10px}
+.opt{text-align:left;background:var(--card)}
+.opt.right{border-color:var(--ok);color:var(--ok);font-weight:700}
+.opt.wrong{border-color:var(--no);color:var(--no);text-decoration:line-through}
+.prompt{font-size:1.6rem;font-weight:700;line-height:1.2;margin:8px 0 14px}
+.dim{color:var(--dim);font-size:.9rem}.ok{color:var(--ok)}.no{color:var(--no)}
+input,textarea{width:100%;background:var(--card);border:2px solid var(--dim);border-radius:12px;padding:12px;font-size:20px}
+.acc{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:8px}.acc button{min-height:44px;padding:0}
+</style>
 </head>
 <body>
 <main id="app"></main>
